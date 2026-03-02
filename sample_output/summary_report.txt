@@ -1,0 +1,39 @@
+COMPETITOR PRICE TRACKING REPORT
+========================================
+
+Data Source: books.toscrape.com
+Total Products Scraped: 1000
+In Stock: 1000 (100.0%)
+
+PRICING SUMMARY
+----------------------------------------
+  Average Price:  £35.07
+  Median Price:   £35.98
+  Price Range:    £10.00 – £59.99
+  Std Deviation:  £14.45
+
+TOP 5 MOST EXPENSIVE
+----------------------------------------
+                             title  price_gbp
+The Perfect Play (Play by Play #1)      59.99
+ Last One Home (New Beginnings #1)      59.98
+  Civilization and Its Discontents      59.95
+    The Barefoot Contessa Cookbook      59.92
+         The Diary of a Young Girl      59.90
+
+TOP 5 CHEAPEST
+----------------------------------------
+                                                         title  price_gbp
+                                          Greek Mythic History      10.23
+                                                      Patience      10.16
+The Tipping Point: How Little Things Can Make a Big Difference      10.02
+                                         The Origin of Species      10.01
+                                    An Abundance of Katherines      10.00
+
+RATING DISTRIBUTION
+----------------------------------------
+  ★☆☆☆☆  (1/5): 226 books
+  ★★☆☆☆  (2/5): 196 books
+  ★★★☆☆  (3/5): 203 books
+  ★★★★☆  (4/5): 179 books
+  ★★★★★  (5/5): 196 books
